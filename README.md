@@ -1,5 +1,7 @@
 # TriagePulse x402 · User Feedback & GitHub Issue Auto-Triage
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-triagepulse-x402-6eca8031/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-triagepulse-x402-6eca8031)
+
 Zero-seat-tax Canny ($79/mo) alternative. Ingest raw user feedback (plain text, CSV, JSON) or live public GitHub issues (`owner/repo`), collapse semantic duplicates via Jaccard token clustering, score Urgency / MRR at risk / RICE (`P0`–`P3`), and export ready-to-paste GitHub issue drafts and Slack Block Kit digests.
 
 ## Links
