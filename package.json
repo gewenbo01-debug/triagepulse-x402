@@ -1,0 +1,29 @@
+{
+  "name": "triagepulse-x402",
+  "version": "1.0.0",
+  "description": "Canny $79/mo Alternative & Deterministic User Feedback / GitHub Issue Auto-Triage API (Semantic Clustering, RICE Priority, Slack Digest, Self-Hosted Collector Kit, CLI, Remote MCP & x402 Base USDC).",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "triagepulse-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "user-feedback",
+    "issue-triage",
+    "canny-alternative",
+    "product-management",
+    "github-issues",
+    "rice-prioritization",
+    "x402",
+    "mcp"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

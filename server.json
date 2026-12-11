@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/triagepulse-x402",
+  "title": "TriagePulse x402 — User Feedback & GitHub Issue Auto-Triage",
+  "description": "Cluster scattered user feedback & live GitHub issues, deduplicate noise, score RICE/churn risk & export P0-P2 tasks via MCP/x402.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/triagepulse-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://triage.psyverse.fun/mcp"
+    }
+  ]
+}
